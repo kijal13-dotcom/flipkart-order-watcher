@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:orientation="vertical" android:padding="16dp" android:layout_width="match_parent" android:layout_height="match_parent">
+    <TextView android:text="Flipkart Order Watcher v2.2" android:textSize="22sp" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <TextView android:text="New + Cancelled + Returns + Shipped + Delivered + Daily Summary" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <WebView android:id="@+id/webView" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:layout_marginTop="12dp" />
+    <TextView android:id="@+id/statusText" android:text="Status: Not started" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="8dp" />
+    <TextView android:text="Alert me for:" android:textStyle="bold" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@+id/alertNew" android:text="New" android:checked="true" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <CheckBox android:id="@+id/alertCancelled" android:text="Cancelled" android:checked="true" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <CheckBox android:id="@+id/alertReturn" android:text="Returns" android:checked="true" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <CheckBox android:id="@+id/alertShipped" android:text="Shipped" android:checked="true" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <CheckBox android:id="@+id/alertDelivered" android:text="Delivered" android:checked="true" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <CheckBox android:id="@+id/alertSummary" android:text="Daily Summary" android:checked="true" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <TextView android:text="Daily Summary Time (24h, e.g. 21:00)" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/summaryTimeInput" android:text="21:00" android:inputType="time" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:text="Your WhatsApp number (e.g. 919876543210)" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/numberInput" android:hint="919876543210" android:inputType="phone" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <TextView android:text="WhatsApp Mode" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+    <Spinner android:id="@+id/modeSpinner" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/phoneIdInput" android:hint="WhatsApp Cloud - Phone Number ID" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/tokenInput" android:hint="WhatsApp Cloud - Access Token" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <EditText android:id="@+id/callMeBotInput" android:hint="CallMeBot API Key" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/saveBtn" android:text="Save" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/startBtn" android:text="Start Watching" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <Button android:id="@+id/checkNowBtn" android:text="Check Now" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/testBtn" android:text="Test WhatsApp" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+        <Button android:id="@+id/stopBtn" android:text="Stop" android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" />
+    </LinearLayout>
+    <Button android:id="@+id/openWhatsAppBtn" android:text="Open WhatsApp" android:layout_width="match_parent" android:layout_height="wrap_content" />
+</LinearLayout>
